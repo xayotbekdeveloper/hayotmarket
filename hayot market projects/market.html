@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+    <html lang="ru"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayot Market</title>
+    <link rel="stylesheet" href="market.css">
+</head>
+<body>
+    <main class="page">
+        <header class="hero">
+            <div class="hero-inner">
+                <h1 class="brand">Hayot Market</h1>
+                <p class="tag">Arzon narxda sotib oling. Barakalli xaridlar qiling!.</p>
+            </div>
+        </header>
+
+        <section class="container">
+            <div class="card">
+                <h2>Hisob yarating</h2>
+                <p class="lead">Do'koningizni ajrating — bir daqiqada tayyor.</p>
+
+                <form id="registerForm" novalidate>
+                    <div class="row two">
+                        <label class="field">
+                            <span>Ismingiz</span>
+                            <input type="text" name="fullname" required placeholder="masalan: Ali Akbarov">
+                        </label>
+                        <label class="field">
+                            <span>Do'kon nomi</span>
+                            <input type="text" name="storename" required placeholder="masalan: Ali hunarmandchiligi">
+                        </label>
+                    </div>
+
+                    <label class="field">
+                        <span>Emailingiz</span>
+                        <input type="email" name="email" required placeholder="siz@domen.uz">
+                    </label>
+
+                    <label class="field">
+                        <span>Telefon raqamingiz</span>
+                        <input type="tel" name="phone" placeholder="+998 90 123 45 67">
+                    </label>
+
+                    <div class="row two">
+                        <label class="field">
+                            <span>Parolingiz</span>
+                            <input type="password" name="password" required placeholder="Kamida 8 ta belgi">
+                        </label>
+                        <label class="field">
+                            <span>Parolingizni tasdiqlang</span>
+                            <input type="password" name="confirm" required placeholder="Parolni takrorlang">
+                        </label>
+                    </div>
+
+                    <div class="actions">
+                        <button type="submit" class="btn primary">Hisob yaratish <a href="marketsell.html"></a></button>
+                        <button type="button" id="demoBtn" class="btn ghost">Demo sinash</button>
+                    </div>
+                    <p class="small">Hisob yaratish orqali siz >Shartlar</a> va <a href="#">Maxfiylik</a> siyosatiga rozisiz.</p>
+                </form>
+            </div>
+            <aside class="panel">
+                <h3>Nega Hayot Marketdan sotib olish kerak?</h3>
+                <ul>
+                    <li>Past narxlar, tez to'lovlar</li>
+                    <li>Sifatli mahsulotlar</li>
+                    <li>Zamonaviy platforma</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="popular">
+            <div class="container">
+                <h2 class="section-title">Mashhur mahsulotlar</h2>
+                <div id="productGrid" class="product-grid"></div>
+            </div>
+        </section>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        <a href="t.me/+998935418727">Mahsulotni buyurtma yoki malumot olaman desangiz shunga yozing!</a>
+    </main>
+
+    <script src="market.js"></script>
+</body>
+</html>
